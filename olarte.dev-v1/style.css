@@ -37,22 +37,19 @@ body{
     }
 }
 .info-cards{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
 }
 .info-card{
     background-color: #102236;
     border: 2px solid #1b2b3f;
     border-radius: 16px; 
     
-    padding: 0px 5px;
-    margin: 0px;
-    width: fit-content;
+    padding: 10px 10px 5px 5px;
+    margin: 0px
 }
 .info-card-text{
-    padding: 4px 30px 4px 4px; 
+    padding: 0px; 
     margin: 0px;
 }
 
@@ -229,17 +226,14 @@ nav a:hover {
     /* justify-content: center;
     align-items: center; */
     gap: 0px; 
-    padding: 40x 20px;
+    padding: 40xp   20px;
     flex-wrap: wrap;
+    max-width: 1100px;
 }
 .about-text {
   width: fit-content;
   margin: 0 auto;
   text-align: left;
-}
-.about-text{
-    max-width: 500px;
-    margin: 0px 400px;
 }
 .about-text p {
     line-height: 1.5;
